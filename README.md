@@ -1,5 +1,5 @@
 # Hi, I'm Manoj Karthick S
-B.Sc Computer Science graduate from Madurai, open to software developer opportunities.
+B.Sc Computer Science graduate from Madurai, looking for software developer opportunities.
 
 ## Skills
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
